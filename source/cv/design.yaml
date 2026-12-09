@@ -6,7 +6,7 @@ design:
     bottom_margin: 0.5in
     left_margin: 0.65in
     right_margin: 0.65in
-    show_footer: true
+    show_footer: false
     show_top_note: false
   colors:
     body: rgb(26, 26, 28)
@@ -43,3 +43,11 @@ design:
       section_titles: true
     alignment: left
     date_and_location_column_alignment: right
+  templates:
+    experience_entry:
+      main_column: "**POSITION**, COMPANY -- LOCATION -- DATE\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: ""
+    education_entry:
+      main_column: "**INSTITUTION**, DEGREE_WITH_AREA -- DATE\nSUMMARY\nHIGHLIGHTS"
+      date_and_location_column: ""
+      degree_column: null

@@ -50,7 +50,7 @@ cv:
         end_date: 2024-05
         highlights:
           - "Built and maintained iOS/macOS healthcare apps used daily in US clinics — secure messaging, video consultations, offline-first sync — [live on the App Store](https://apps.apple.com/us/app/symplast-practice/id965799573)."
-          - Led a 100k+ LoC Objective-C → Swift migration onto modular MVVM/Clean Architecture; cut crash rate ~40%.
+          - Led a 100k+ line Objective-C to Swift migration onto modular MVVM/Clean Architecture; cut crash rate ~40%.
           - Built reactive data pipelines that removed a class of race conditions; mentored juniors, drove architecture review.
 
       - company: "[Pro IT](https://proitr.ru)"
@@ -62,7 +62,7 @@ cv:
           - Shipped native iOS apps for enterprise and government clients; reusable UI components, REST layers, Fastlane CI.
 
     Open Source:
-      - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (10k★), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k★), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k★), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
+      - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (10k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
 
     Technical Skills:
       - label: Cross-platform
