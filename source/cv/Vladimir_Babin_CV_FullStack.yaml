@@ -1,6 +1,7 @@
 cv:
   name: Vladimir Babin
   headline: "Full-Stack Product Engineer (TypeScript · Node · React · TON) · Remote since 2015"
+  location: Bali, Indonesia (UTC+8)
   email: vovababin@gmail.com
   website: https://chiliec.github.io/portfolio
   social_networks:
@@ -72,10 +73,8 @@ cv:
         details: Node.js, Fastify, REST APIs, Telegram & WhatsApp bots, Stripe, PHP/Yii2, MongoDB, SQLite, PostgreSQL
       - label: Blockchain
         details: TON, smart-contract (Tact) integration on mainnet, on-chain data parsing, wallet integration, TON Connect
-      - label: Mobile
-        details: Swift, SwiftUI, Kotlin Multiplatform (native clients when needed)
-      - label: Architecture
-        details: MVVM, Clean Architecture, modularization, offline-first sync
+      - label: Mobile & Architecture
+        details: Swift, SwiftUI, Kotlin Multiplatform; MVVM, Clean Architecture, modularization, offline-first sync
       - label: Testing & Tooling
         details: vitest, Jest, XCTest, Docker, Kamal, GitHub Actions, GitLab CI, Git
       - label: Languages (spoken)

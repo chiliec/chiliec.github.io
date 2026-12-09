@@ -1,6 +1,7 @@
 cv:
   name: Vladimir Babin
   headline: "Senior iOS Engineer (iOS & macOS, Swift, SwiftUI) · Architecture-led, agent-driven delivery · Remote since 2015"
+  location: Bali, Indonesia (UTC+8)
   email: vovababin@gmail.com
   website: https://chiliec.github.io/portfolio
   social_networks:
@@ -63,7 +64,7 @@ cv:
         start_date: 2015-02
         end_date: 2021-10
         highlights:
-          - Shipped native iOS apps for enterprise and government clients (UIKit, REST); automated releases with Fastlane and CI; mentored juniors.
+          - Shipped native iOS apps for enterprise and government clients (UIKit, REST); Fastlane/CI releases; mentored juniors.
 
     Technical Skills:
       - label: Languages & UI
@@ -74,10 +75,8 @@ cv:
         details: MVVM, Clean Architecture, modularization, SPM
       - label: Data & Networking
         details: Core Data, SwiftData, SQLite, Keychain, offline-first sync, URLSession, Codable
-      - label: Testing
-        details: XCTest, Swift Testing
-      - label: Tooling & CI/CD
-        details: Xcode, Instruments, App Store Connect, TestFlight, signing & notarization, Fastlane, GitHub Actions
+      - label: Testing & CI/CD
+        details: XCTest, Swift Testing, Xcode, Instruments, App Store Connect, TestFlight, notarization, Fastlane, GitHub Actions
       - label: AI
         details: Apple Foundation Models (on-device), Claude Code, spec-driven development, agent context engineering
       - label: Languages (spoken)
