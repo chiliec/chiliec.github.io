@@ -26,7 +26,7 @@ cv:
           - "Shipped 10 public apps and developer tools since Apr 2026 across TypeScript, Swift, and Kotlin Multiplatform — a Claude-powered Telegram voice bot ([indonesian](https://github.com/chiliec/indonesian)), a macOS menu-bar app ([ClaudeBar](https://github.com/chiliec/ClaudeBar)), four App Store apps."
           - Own architecture and specs end to end, direct AI coding agents through implementation.
 
-      - company: "[Axveer](https://axveer.com)"
+      - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
         location: USA, Remote
         start_date: 2026-03
@@ -62,6 +62,9 @@ cv:
         highlights:
           - Shipped native iOS apps for enterprise and government clients; built internal tools and backends in PHP, Python, Go, and TypeScript; automated build/test/release (Fastlane, CI).
 
+    Open Source:
+      - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (10k★), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k★), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k★), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
+
     Technical Skills:
       - label: Frontend
         details: React, TypeScript, JavaScript, HTML, CSS
@@ -76,7 +79,7 @@ cv:
       - label: Testing & Tooling
         details: vitest, Jest, XCTest, Docker, Kamal, GitHub Actions, GitLab CI, Git
       - label: Languages (spoken)
-        details: English — C1 (advanced); Russian — native
+        details: English — B2 (upper-intermediate); Russian — native
 
     Education:
       - institution: Perm State Agro-Technological University

@@ -24,9 +24,10 @@ cv:
         end_date: present
         highlights:
           - Own architecture and specs, direct Claude Code agents through implementation — 10 public apps and developer tools shipped since Apr 2026 across Swift, Kotlin Multiplatform, and TypeScript.
-          - Build the agent context layer — conventions, review protocol, session memory — and run self-hosted agents on scheduled, self-verifying tasks.
+          - Built the agent context layer — conventions, review protocol, session memory — and run self-hosted agents on scheduled, self-verifying tasks.
+          - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (10k★), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k★), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k★), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
 
-      - company: "[Axveer](https://axveer.com)"
+      - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
         location: USA, Remote
         start_date: 2026-03
@@ -70,14 +71,12 @@ cv:
         details: Claude API, tool use & structured output, context engineering, cited retrieval Q&A, Apple Foundation Models (on-device)
       - label: Agents & Tooling
         details: Claude Code plugins & skills, multi-agent orchestration, task delegation, MCP, cron-scheduled agents
-      - label: Languages
-        details: TypeScript, JavaScript, Node.js, Python, Swift, Kotlin
-      - label: Product & Web
-        details: React, Telegram & WhatsApp bots, Mini Apps, REST API design, native iOS/macOS clients
+      - label: Languages & Product
+        details: TypeScript, Node.js, Python, Swift, Kotlin; React, Telegram & WhatsApp bots, Mini Apps, REST APIs, native iOS/macOS
       - label: Data & Infra
         details: MongoDB, SQLite, PostgreSQL, Docker/Kamal, self-hosted deployment, GitHub Actions, GitLab CI, Git
       - label: Languages (spoken)
-        details: English — C1 (advanced); Russian — native
+        details: English — B2 (upper-intermediate); Russian — native
 
     Education:
       - institution: Perm State Agro-Technological University
