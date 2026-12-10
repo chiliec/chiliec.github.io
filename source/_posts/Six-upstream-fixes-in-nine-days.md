@@ -4,7 +4,7 @@ date: 2026-12-10 12:00:00
 tags: [open-source, c, typescript, python, accessibility]
 categories:
 ---
-Between 29 November and 7 December I had six bug fixes merged into projects I do not maintain: c-ares, libzip, typeshed, reka-ui, wealthfolio and local-deep-research. Four languages, six review cultures, and the fastest merge took 72 minutes. The diffs have little in common. The pull requests have a lot. <!-- more -->
+Between 29 November and 7 December I had 14 pull requests merged into projects I do not maintain, out of [380+ overall](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Achiliec+-user%3Achiliec+-org%3Aviz-cx+-org%3ANxtGnSft+-org%3AAxveer+-org%3AAxveer-East+-org%3AVIZ-Blockchain+-org%3Acube-worlds+-user%3AMaxmarok+-org%3ASymplastLLC&type=pullrequests). This post looks at six of them: c-ares, libzip, typeshed, reka-ui, wealthfolio and local-deep-research. Four languages, six review cultures, and the fastest merge took 72 minutes. The diffs have little in common. The pull requests have a lot. <!-- more -->
 
 ## The six
 
