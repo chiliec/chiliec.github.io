@@ -1,6 +1,6 @@
 ---
 title: A signed, notarized, Sparkle-updated macOS release from a git tag
-date: 2026-09-21 10:00:00
+date: 2026-11-14 19:40:00
 tags: [macos, sparkle, github-actions, notarization]
 categories:
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Warp's Project Explorer goes stale after git checkout, and what I could not prove"
-date: 2026-11-03 10:00:00
+date: 2026-11-04 14:40:00
 tags: [macos, fsevents, warp, git, debugging]
 categories:
 ---

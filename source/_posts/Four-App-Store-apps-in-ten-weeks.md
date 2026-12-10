@@ -1,6 +1,6 @@
 ---
 title: Four App Store apps in ten weeks, solo
-date: 2026-10-04 15:00:00
+date: 2026-10-24 08:40:00
 tags: [ios, kotlin-multiplatform, swiftui, app-store]
 categories:
 ---

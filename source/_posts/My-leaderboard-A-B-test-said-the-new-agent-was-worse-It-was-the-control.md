@@ -1,6 +1,6 @@
 ---
 title: My leaderboard A/B test said the new agent was worse. It was the control.
-date: 2026-10-18 10:00:00
+date: 2026-10-22 18:15:00
 tags: [kaggle, evaluation, statistics, python, agents]
 categories:
 ---

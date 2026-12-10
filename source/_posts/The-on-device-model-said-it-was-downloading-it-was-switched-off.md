@@ -1,6 +1,6 @@
 ---
 title: The on-device model said it was downloading. It was switched off.
-date: 2026-10-30 10:00:00
+date: 2026-11-17 16:50:00
 tags: [swift, ios, foundation-models, apple-intelligence, retrospective]
 categories:
 ---

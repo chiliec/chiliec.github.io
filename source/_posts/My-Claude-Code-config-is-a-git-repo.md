@@ -1,6 +1,6 @@
 ---
 title: My Claude Code config is a git repo
-date: 2026-09-26 10:00:00
+date: 2026-12-01 14:50:00
 tags: [claude-code, tooling, dotfiles]
 categories:
 ---

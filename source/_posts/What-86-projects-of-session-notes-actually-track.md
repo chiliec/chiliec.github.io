@@ -1,6 +1,6 @@
 ---
 title: What 86 projects of session notes actually track
-date: 2026-10-16 10:00:00
+date: 2026-11-26 14:45:00
 tags: [claude-code, data]
 categories:
 ---

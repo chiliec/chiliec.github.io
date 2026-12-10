@@ -1,6 +1,6 @@
 ---
 title: "How I work with AI agents: specs, plans, and a memory that survives the session"
-date: 2026-10-12 17:00:00
+date: 2026-11-21 12:45:00
 tags: [claude-code, ai, workflow]
 categories:
 ---

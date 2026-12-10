@@ -1,6 +1,6 @@
 ---
 title: "83 pull requests in twelve years, then 298 in one"
-date: 2026-12-10 21:00:00
+date: 2026-12-10 20:30:00
 tags: [open-source, career, data, retrospective]
 categories:
 ---

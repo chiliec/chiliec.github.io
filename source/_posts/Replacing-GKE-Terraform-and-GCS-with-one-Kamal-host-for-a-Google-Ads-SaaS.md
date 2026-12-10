@@ -1,6 +1,6 @@
 ---
 title: Replacing GKE, Terraform and GCS with one Kamal host for a Google Ads SaaS
-date: 2026-10-02 10:00:00
+date: 2026-10-30 11:35:00
 tags: [kamal, kubernetes, devops, terraform]
 categories:
 ---

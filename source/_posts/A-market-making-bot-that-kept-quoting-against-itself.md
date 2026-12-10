@@ -1,6 +1,6 @@
 ---
 title: A market-making bot that kept quoting against itself
-date: 2026-10-10 10:00:00
+date: 2026-09-20 10:45:00
 tags: [python, asyncio, ton, trading, market-making]
 categories:
 ---

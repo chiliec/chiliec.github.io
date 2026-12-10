@@ -1,6 +1,6 @@
 ---
 title: Account deletion is a store requirement, here is the cheapest compliant version
-date: 2026-09-24 10:00:00
+date: 2026-10-07 19:35:00
 tags: [app-store, google-play, backend, privacy]
 categories:
 ---

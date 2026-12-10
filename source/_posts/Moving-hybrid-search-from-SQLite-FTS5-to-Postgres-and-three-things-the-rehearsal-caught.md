@@ -1,6 +1,6 @@
 ---
 title: Moving hybrid search from SQLite FTS5 to Postgres, and the three things the rehearsal caught
-date: 2026-12-03 10:00:00
+date: 2026-11-30 19:30:00
 tags: [rag, transcription, postgres, pgvector]
 categories:
 ---

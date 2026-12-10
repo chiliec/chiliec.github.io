@@ -1,6 +1,6 @@
 ---
 title: Where 210 GB of a developer Mac goes
-date: 2026-09-23 10:00:00
+date: 2026-10-10 20:15:00
 tags: [macos, xcode, tooling]
 categories:
 ---

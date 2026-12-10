@@ -1,6 +1,6 @@
 ---
 title: "One creepypasta archive, five starts: 2017 to 2026"
-date: 2026-12-01 19:00:00
+date: 2026-10-09 12:55:00
 tags: [side-projects, php, laravel, nextjs, retrospective]
 categories:
 ---

@@ -1,6 +1,6 @@
 ---
 title: What an automated pipeline learned from its first 229 Threads posts
-date: 2026-12-10 22:00:00
+date: 2026-12-10 11:40:00
 tags: [threads, data, automation, retrospective]
 categories:
 ---

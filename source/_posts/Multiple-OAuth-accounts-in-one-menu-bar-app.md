@@ -1,6 +1,6 @@
 ---
 title: Multiple OAuth accounts in one menu bar app
-date: 2026-09-22 10:00:00
+date: 2026-11-16 22:30:00
 tags: [macos, swift, keychain, oauth]
 categories:
 ---

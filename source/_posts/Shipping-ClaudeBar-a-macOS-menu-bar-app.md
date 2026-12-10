@@ -1,6 +1,6 @@
 ---
 title: "Shipping ClaudeBar: a small macOS menu bar app, 35 releases later"
-date: 2026-10-08 16:00:00
+date: 2026-11-07 09:10:00
 tags: [macos, swift, swiftui, claude-code]
 categories:
 ---

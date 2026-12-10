@@ -1,6 +1,6 @@
 ---
 title: The iTunes Lookup API caches for a day, and a query param fixes it
-date: 2026-11-05 18:00:00
+date: 2026-10-15 08:00:00
 tags: [app-store, api, hexo]
 categories:
 ---

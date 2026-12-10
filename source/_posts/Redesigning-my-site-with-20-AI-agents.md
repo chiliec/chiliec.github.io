@@ -1,10 +1,10 @@
 ---
 title: Redesigning my site with 20 AI agents in 89 minutes
-date: 2026-09-30 12:00:00
+date: 2026-10-12 22:25:00
 tags: [claude-code, ai, web]
 categories:
 ---
-The site you're reading was redesigned yesterday. I didn't write the code — I wrote the spec, approved a plan, and let Claude Code run it through a pipeline of subagents: 9 tasks, 20 agents, 89 minutes of active work. Here's what that actually looked like, including the parts that didn't go to plan. <!-- more -->
+The site you're reading was redesigned on 29 September. I didn't write the code — I wrote the spec, approved a plan, and let Claude Code run it through a pipeline of subagents: 9 tasks, 20 agents, 89 minutes of active work. Here's what that actually looked like, including the parts that didn't go to plan. <!-- more -->
 
 ## Spec first, code later
 

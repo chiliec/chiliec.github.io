@@ -1,6 +1,6 @@
 ---
 title: "A Telegram dice bot that pays from a blockchain: the best change was deleting the login"
-date: 2026-11-19 15:00:00
+date: 2026-10-11 17:05:00
 tags: [telegram, typescript, blockchain, retrospective]
 categories:
 ---

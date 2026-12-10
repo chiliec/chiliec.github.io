@@ -1,6 +1,6 @@
 ---
 title: A Go proxy for the Claude API that billed every stream and logged none of them
-date: 2026-11-30 10:00:00
+date: 2026-11-29 15:15:00
 tags: [go, postgres, sse, proxy]
 categories:
 ---

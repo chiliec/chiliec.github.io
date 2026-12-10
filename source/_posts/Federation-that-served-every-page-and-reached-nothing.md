@@ -1,6 +1,6 @@
 ---
 title: "Federation that served every page and reached nothing: adding ActivityPub to viz.cx"
-date: 2026-12-06 10:00:00
+date: 2026-11-28 21:00:00
 tags: [activitypub, fediverse, nextjs, fedify, retrospective]
 categories:
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Porting a GitLab merge bot from API v3 to v4, as an iOS developer writing Scala"
-date: 2026-11-28 18:00:00
+date: 2026-10-05 14:45:00
 tags: [gitlab, scala, api, retrospective]
 categories:
 ---

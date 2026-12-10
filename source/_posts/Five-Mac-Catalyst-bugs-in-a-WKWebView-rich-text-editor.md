@@ -1,6 +1,6 @@
 ---
 title: Five Mac Catalyst bugs in a WKWebView rich text editor
-date: 2026-11-13 13:00:00
+date: 2026-10-23 14:55:00
 tags: [swift, mac-catalyst, wkwebview, retrospective]
 categories:
 ---

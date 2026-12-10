@@ -1,6 +1,6 @@
 ---
 title: Renaming a public Swift API without breaking anyone
-date: 2026-09-20 10:00:00
+date: 2026-10-26 15:40:00
 tags: [swift, codable, api-design]
 categories:
 ---

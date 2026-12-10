@@ -1,6 +1,6 @@
 ---
 title: Shipping a Godot game to both stores with tag-based CI
-date: 2026-09-25 10:00:00
+date: 2026-10-06 20:00:00
 tags: [godot, ios, android, ci]
 categories:
 ---

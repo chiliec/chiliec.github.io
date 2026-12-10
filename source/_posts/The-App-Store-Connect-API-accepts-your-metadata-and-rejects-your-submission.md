@@ -1,6 +1,6 @@
 ---
 title: The App Store Connect API accepts your metadata and rejects your submission
-date: 2026-10-20 10:00:00
+date: 2026-11-13 13:55:00
 tags: [app-store, api, ios, release]
 categories:
 ---

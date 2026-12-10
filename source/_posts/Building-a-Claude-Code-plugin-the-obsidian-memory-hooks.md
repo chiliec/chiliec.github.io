@@ -1,6 +1,6 @@
 ---
 title: "Building a Claude Code plugin: the obsidian-memory hooks"
-date: 2026-09-27 10:00:00
+date: 2026-12-05 16:55:00
 tags: [claude-code, obsidian, plugin]
 categories:
 ---

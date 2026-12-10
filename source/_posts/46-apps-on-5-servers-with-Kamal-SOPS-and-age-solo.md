@@ -1,6 +1,6 @@
 ---
 title: 46 apps on 5 servers with Kamal, SOPS, and age, solo
-date: 2026-09-29 20:00:00
+date: 2026-10-28 11:25:00
 tags: [kamal, docker, devops]
 categories:
 ---

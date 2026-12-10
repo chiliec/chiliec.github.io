@@ -1,6 +1,6 @@
 ---
 title: An 82 GB BuildKit cache on my remote builder, and the weekly prune that caps it
-date: 2026-11-07 10:00:00
+date: 2026-10-29 11:50:00
 tags: [docker, buildkit, devops, kamal]
 categories:
 ---
