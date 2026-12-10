@@ -10,6 +10,6 @@ Real screenshots, captured 2026-06-04.
 | `icon-*.jpg` | App Store icons (512 px) for BaliSurf, Callback, SLOVO, Lancar — from `artworkUrl512` in the iTunes Lookup |
 
 TalkNative uses an inline SVG architecture diagram in `index.html` rather than
-screenshots — the app is work in progress and has no shippable UI.
+screenshots — a deliberate choice kept after the app shipped to the App Store in October 2026.
 
 To swap an image: replace the file, keep the filename, re-run `../../../build-tools/build-portfolio.sh`.

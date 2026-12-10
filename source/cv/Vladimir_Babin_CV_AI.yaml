@@ -64,7 +64,7 @@ cv:
 
     Selected AI Work:
       - "[obsidian-memory](https://github.com/chiliec/obsidian-memory) — Claude Code plugin: saves each session to an Obsidian vault, restores it as context next run."
-      - "[TalkNative](https://github.com/chiliec/TalkNative) — on-device iOS text enhancer on Apple Foundation Models — zero servers, four tested Swift packages."
+      - "[TalkNative](https://apps.apple.com/us/app/talknative-ai/id6815671273) and [Flirty](https://apps.apple.com/us/app/flirty-reply-assistant/id6818101304) — iOS apps on on-device Apple Foundation Models, live on the App Store; Flirty falls back to Claude."
       - "[indonesian](https://github.com/chiliec/indonesian) — Claude-powered Telegram conversation partner: scenario role-play with voice (Deepgram STT + Google TTS)."
 
     Technical Skills:
