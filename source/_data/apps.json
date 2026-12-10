@@ -1,9 +1,43 @@
 [
   {
+    "id": 6818101304,
+    "name": "Flirty: Reply Assistant",
+    "url": "https://apps.apple.com/us/app/flirty-reply-assistant/id6818101304",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/71/f5/4071f511-187b-1504-e140-3f1231da63e3/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/eb/4b/36eb4ba4-0f03-babe-3366-3dbe3d1f6416/03-chat-reply.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/3d/b9/8e3db9b5-aff8-af51-0642-f999f31111a7/01-list.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/75/fa/3975facb-2e1c-37fa-9ab0-9b064ab7f1db/02-chat-input.png/480x0w.webp"
+    ],
+    "tagline": "Flirty helps you answer the messages you keep rereading. Paste what she sent or drop in a chat screenshot, add a line of real context if you want, pick a tone, and tap Generate. You get a short, natural reply you can copy or regenerate until it fits.",
+    "genre": "Lifestyle",
+    "minOS": "26.0",
+    "version": "1.0",
+    "released": "2026-10-27",
+    "updated": "2026-10-27"
+  },
+  {
+    "id": 6815671273,
+    "name": "TalkNative AI",
+    "url": "https://apps.apple.com/us/app/talknative-ai/id6815671273",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/ba/3a/76ba3ac5-b71d-be24-d76f-d231d6da526c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/f2/33/0ef233c0-0833-767f-2ea0-ba4a0b0c726d/02-enhance-results.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/91/7b/9d917b43-c889-365a-8fbd-7efc94b39327/06-presets.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/8f/ff/258fffce-66b7-5565-6ad5-29ee3586acfa/01-enhance-input.png/480x0w.webp"
+    ],
+    "tagline": "TalkNative rewrites what you write so it reads like a native English speaker wrote it. Paste a message, tap Enhance, and get three rewrites side by side in different tones: professional, friendly, concise, and more. Pick the one that fits, copy it, and send.",
+    "genre": "Productivity",
+    "minOS": "26.0",
+    "version": "1.0",
+    "released": "2026-10-24",
+    "updated": "2026-10-25"
+  },
+  {
     "id": 6801866165,
     "name": "BaliSurf",
     "url": "https://apps.apple.com/us/app/balisurf/id6801866165",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/8a/5d/a58a5d58-0ad1-c5ef-c9ed-7c44f092b9a9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/a6/3c/73a63cd4-1d07-d809-97f3-6ca88f0bd0a6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/4a/ab/1a4aab83-ef02-b6e0-f09a-6e832b8dd61e/01-list.png/480x0w.webp",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/8d/7f/968d7f73-349e-2f32-471a-9f1e80b1fbee/02-detail.png/480x0w.webp",
@@ -12,59 +46,59 @@
     "tagline": "BaliSurf answers one question for 20 named reef breaks in Bali, Nusa Lembongan and Lombok: is it worth paddling out, and when?",
     "genre": "Sports",
     "minOS": "16.0",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "released": "2026-09-16",
-    "updated": "2026-09-18"
+    "updated": "2026-10-06"
   },
   {
     "id": 6796242315,
     "name": "Callback: Interview Prep",
     "url": "https://apps.apple.com/us/app/callback-interview-prep/id6796242315",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/09/7d/2a097da5-1bb0-45ce-3080-9cb50d7da441/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/37/75/e83775ad-f3b0-4a63-01ed-c16fc05f9e6e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "screenshots": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/68/ae/c568ae82-ea22-5647-fcf5-4b1626d85065/01-home.png/480x0w.webp",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/07/96/8b0796fb-c4b9-6d82-9786-c93c0bb05883/02-topics.png/480x0w.webp",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/91/30/d8913061-6293-0fb5-faea-9e8e5f3c3504/03-topic-detail.png/480x0w.webp"
     ],
-    "tagline": "Callback prepares you for iOS developer interviews — on the train, in a waiting room, or the night before the real thing. Everything works offline. There is no account to create, nothing to sign in to, and no network connection required.",
+    "tagline": "Callback prepares you for iOS developer interviews — on the train, in a waiting room, or the night before the real thing. Everything works offline. There is no account to create, nothing to sign in to, and no network connection required — only anonymous screen-view analytics on our own server.",
     "genre": "Education",
     "minOS": "18.0",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "released": "2026-08-21",
-    "updated": "2026-08-21"
+    "updated": "2026-10-06"
   },
   {
     "id": 6796900036,
     "name": "SLOVO: Russian Phrases",
     "url": "https://apps.apple.com/us/app/slovo-russian-phrases/id6796900036",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3b/c5/b53bc54b-8a1e-81cb-a9b9-2cab4f921a71/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/73/4a/f4734aee-088c-497e-9c4f-5195a82a7b20/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
     "screenshots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/2b/c4/462bc423-79d9-b624-e24b-5df02b37a8e4/01-home.png/480x0w.webp",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/fc/63/bbfc631d-970e-0a8b-2c4c-2c29c29733aa/01-home.png/480x0w.webp",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/52/50/3d525014-d3dd-569a-6273-108a4b83a60b/02-study.png/480x0w.webp"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/da/b3/e6dab316-34fb-4286-26e4-c514f392541b/01-home.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/46/12/a24612d0-276a-1e02-490f-68c41b0bb440/02-study.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/95/3d/70953d30-5e74-01c3-3d6e-07008c43beaf/03-quiz.png/480x0w.webp"
     ],
     "tagline": "SLOVO is a gamified phrasebook trainer for people who enjoy Russian and want to pick up genuinely useful words and phrases — no grammar drills, no pressure.",
     "genre": "Education",
     "minOS": "16.0",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "released": "2026-08-14",
-    "updated": "2026-08-14"
+    "updated": "2026-10-06"
   },
   {
     "id": 6795209576,
     "name": "Lancar",
     "url": "https://apps.apple.com/us/app/lancar/id6795209576",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0d/a1/8a/0da18a7a-439f-0b76-361e-34723fdf9e0f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/f5/99/bff59950-e100-5c7b-1fda-1a6b1a99f76b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
     "screenshots": [
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/fb/3b/f5fb3b05-0235-59b0-b22e-1517dfb82185/01-beranda.png/480x0w.webp",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/57/dc/5157dca1-036f-22a4-e2ff-e13b34948051/02-kartu-modules.png/480x0w.webp",
-      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/b0/f9/43b0f938-f5cb-548a-a688-7d1eb6845f63/03-kartu-card-front.png/480x0w.webp"
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/e9/bf/ace9bf32-d8ff-5ac4-d029-16589563f387/01-beranda.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/49/ed/7a49edf2-56b4-e1f1-df38-b7f5b38a76bd/02-kartu-modules.png/480x0w.webp",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/4c/94/624c94ca-5b2d-6966-3169-b6ae33aef3f1/03-kartu-card-front.png/480x0w.webp"
     ],
     "tagline": "Lancar — learn Indonesian vocabulary, anywhere.",
     "genre": "Education",
     "minOS": "16.0",
-    "version": "1.0.5",
+    "version": "1.0.7",
     "released": "2026-08-06",
-    "updated": "2026-08-06"
+    "updated": "2026-10-03"
   }
 ]

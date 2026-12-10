@@ -24,7 +24,7 @@ cv:
         start_date: 2026-07
         end_date: present
         highlights:
-          - "Shipped 10 public apps and developer tools since Apr 2026 across TypeScript, Swift, and Kotlin Multiplatform — a Claude-powered Telegram voice bot ([indonesian](https://github.com/chiliec/indonesian)), a macOS menu-bar app ([ClaudeBar](https://github.com/chiliec/ClaudeBar)), four App Store apps."
+          - "Shipped 10 public apps and developer tools since Apr 2026 across TypeScript, Swift, and Kotlin Multiplatform — a Claude-powered Telegram voice bot ([indonesian](https://github.com/chiliec/indonesian)), a macOS menu-bar app ([ClaudeBar](https://github.com/chiliec/ClaudeBar)), six App Store apps."
           - Own architecture and specs end to end, direct AI coding agents through implementation.
 
       - company: "[Axveer](https://axveer.io)"
