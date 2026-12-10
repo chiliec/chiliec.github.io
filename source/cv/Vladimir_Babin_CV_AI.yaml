@@ -25,8 +25,8 @@ cv:
         end_date: present
         highlights:
           - Own architecture and specs, direct Claude Code agents through implementation — 10 public apps and developer tools shipped since Apr 2026 across Swift, Kotlin Multiplatform, and TypeScript.
-          - Built the agent context layer — conventions, review protocol, session memory — and run self-hosted agents on scheduled, self-verifying tasks.
-          - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (10k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
+          - Build the agent context layer — conventions, review protocol, session memory — and run self-hosted agents on scheduled, self-verifying tasks.
+          - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (9.9k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
 
       - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
