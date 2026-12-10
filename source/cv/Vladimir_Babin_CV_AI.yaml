@@ -1,6 +1,7 @@
 cv:
   name: Vladimir Babin
   headline: "AI Engineer — LLM Products & Agents (Claude, on-device) · Remote since 2015"
+  location: Bali, Indonesia (UTC+8)
   email: vovababin@gmail.com
   website: https://chiliec.github.io/portfolio
   social_networks:
@@ -25,8 +26,9 @@ cv:
         highlights:
           - Own architecture and specs, direct Claude Code agents through implementation — 10 public apps and developer tools shipped since Apr 2026 across Swift, Kotlin Multiplatform, and TypeScript.
           - Build the agent context layer — conventions, review protocol, session memory — and run self-hosted agents on scheduled, self-verifying tasks.
+          - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (9.9k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
 
-      - company: "[Axveer](https://axveer.com)"
+      - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
         location: USA, Remote
         start_date: 2026-03
@@ -50,7 +52,7 @@ cv:
         end_date: 2024-05
         highlights:
           - "Built healthcare apps used daily in US clinics — EHR, secure messaging, video, offline-first sync ([App Store](https://apps.apple.com/us/app/symplast-practice/id965799573))."
-          - Led a 100k+ LoC Objective-C → Swift migration; cut crash rate ~40%; mentored junior developers.
+          - Led a 100k+ line Objective-C to Swift migration; cut crash rate ~40%; mentored junior developers.
 
       - company: "[Pro IT](https://proitr.ru)"
         position: iOS Developer
@@ -70,14 +72,12 @@ cv:
         details: Claude API, tool use & structured output, context engineering, cited retrieval Q&A, Apple Foundation Models (on-device)
       - label: Agents & Tooling
         details: Claude Code plugins & skills, multi-agent orchestration, task delegation, MCP, cron-scheduled agents
-      - label: Languages
-        details: TypeScript, JavaScript, Node.js, Python, Swift, Kotlin
-      - label: Product & Web
-        details: React, Telegram & WhatsApp bots, Mini Apps, REST API design, native iOS/macOS clients
+      - label: Languages & Product
+        details: TypeScript, Node.js, Python, Swift, Kotlin; React, Telegram & WhatsApp bots, Mini Apps, REST APIs, native iOS/macOS
       - label: Data & Infra
         details: MongoDB, SQLite, PostgreSQL, Docker/Kamal, self-hosted deployment, GitHub Actions, GitLab CI, Git
       - label: Languages (spoken)
-        details: English — C1 (advanced); Russian — native
+        details: English — B2 (upper-intermediate); Russian — native
 
     Education:
       - institution: Perm State Agro-Technological University

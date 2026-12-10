@@ -1,6 +1,7 @@
 cv:
   name: Vladimir Babin
   headline: "Senior Mobile Engineer — native iOS + Kotlin Multiplatform / Compose · Remote since 2015"
+  location: Bali, Indonesia (UTC+8)
   email: vovababin@gmail.com
   website: https://chiliec.github.io/portfolio
   social_networks:
@@ -26,7 +27,7 @@ cv:
           - "Shipped three Kotlin Multiplatform / Compose apps for iOS and Android in ten weeks — [BaliSurf](https://github.com/chiliec/balisurf), [SLOVO](https://github.com/chiliec/slovo), [Lancar](https://github.com/chiliec/indonesian-app) — shared Kotlin UI and logic, platform-native shells, tests in CI, fastlane lanes for App Store and Google Play."
           - "Ship native Apple apps alongside — [Callback](https://github.com/chiliec/Callback) (SwiftUI/SwiftData), [TalkNative](https://github.com/chiliec/TalkNative) (iOS, on-device AI), [ClaudeBar](https://github.com/chiliec/ClaudeBar) (macOS)."
 
-      - company: "[Axveer](https://axveer.com)"
+      - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
         location: USA, Remote
         start_date: 2026-03
@@ -50,7 +51,7 @@ cv:
         end_date: 2024-05
         highlights:
           - "Built and maintained iOS/macOS healthcare apps used daily in US clinics — secure messaging, video consultations, offline-first sync — [live on the App Store](https://apps.apple.com/us/app/symplast-practice/id965799573)."
-          - Led a 100k+ LoC Objective-C → Swift migration onto modular MVVM/Clean Architecture; cut crash rate ~40%.
+          - Led a 100k+ line Objective-C to Swift migration onto modular MVVM/Clean Architecture; cut crash rate ~40%.
           - Built reactive data pipelines that removed a class of race conditions; mentored juniors, drove architecture review.
 
       - company: "[Pro IT](https://proitr.ru)"
@@ -60,6 +61,9 @@ cv:
         end_date: 2021-10
         highlights:
           - Shipped native iOS apps for enterprise and government clients; reusable UI components, REST layers, Fastlane CI.
+
+    Open Source:
+      - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (9.9k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
 
     Technical Skills:
       - label: Cross-platform
@@ -77,7 +81,7 @@ cv:
       - label: Tooling & CI/CD
         details: Xcode, Android Studio, App Store Connect, TestFlight, Fastlane, GitHub Actions, GitLab CI, Git
       - label: Languages (spoken)
-        details: English — C1 (advanced); Russian — native
+        details: English — B2 (upper-intermediate); Russian — native
 
     Education:
       - institution: Perm State Agro-Technological University
