@@ -1,6 +1,6 @@
 ---
 title: "yii2-vote: eleven years of a small PHP extension"
-date: 2026-12-10 16:00:00
+date: 2026-11-22 16:00:00
 tags: [php, yii2, open-source, retrospective]
 categories:
 ---

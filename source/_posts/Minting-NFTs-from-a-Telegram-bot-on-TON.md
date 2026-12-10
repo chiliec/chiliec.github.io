@@ -1,6 +1,6 @@
 ---
 title: "Minting NFTs from a Telegram bot on TON: four commits about one database flag"
-date: 2026-12-10 20:00:00
+date: 2026-12-04 20:00:00
 tags: [ton, blockchain, telegram, typescript, retrospective]
 categories:
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Migrating strangers' apps across Swift versions, 2016–2019"
-date: 2026-12-10 17:00:00
+date: 2026-11-25 17:00:00
 tags: [swift, open-source, migration, retrospective]
 categories:
 ---

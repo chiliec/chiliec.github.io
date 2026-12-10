@@ -1,6 +1,6 @@
 ---
 title: "Porting a Swift blockchain SDK to a sibling chain: three constants and one missing byte"
-date: 2026-12-10 14:00:00
+date: 2026-11-16 14:00:00
 tags: [swift, codable, blockchain, retrospective]
 categories:
 ---

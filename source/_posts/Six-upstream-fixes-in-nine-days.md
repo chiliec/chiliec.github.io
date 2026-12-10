@@ -1,6 +1,6 @@
 ---
 title: "Six upstream fixes in nine days: what the merged pull requests had in common"
-date: 2026-12-10 12:00:00
+date: 2026-12-08 12:00:00
 tags: [open-source, c, typescript, python, accessibility]
 categories:
 ---
