@@ -63,7 +63,7 @@ cv:
           - Shipped native iOS apps for enterprise and government clients; reusable UI components, REST layers, Fastlane CI.
 
     Open Source:
-      - "Merged upstream fixes: [wealthfolio](https://github.com/wealthfolio/wealthfolio/pull/2861) (9.9k stars), [local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/10377) (9.8k stars), [reka-ui](https://github.com/unovue/reka-ui/pull/3453) (7k stars), [typeshed](https://github.com/python/typeshed/pull/16922), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pull/692)."
+      - "[380+ merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Achiliec+-user%3Achiliec+-org%3Aviz-cx+-org%3ANxtGnSft+-org%3AAxveer+-org%3AAxveer-East+-org%3AVIZ-Blockchain+-org%3Acube-worlds+-user%3AMaxmarok+-org%3ASymplastLLC&type=pullrequests) in 200+ open-source projects — [rclone](https://github.com/rclone/rclone/pull/9912), [eslint](https://github.com/eslint/eslint/pull/21322), [telegraf](https://github.com/influxdata/telegraf/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [langchainjs](https://github.com/langchain-ai/langchainjs/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [Sentry](https://github.com/getsentry/sentry-javascript/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec)."
 
     Technical Skills:
       - label: Cross-platform
