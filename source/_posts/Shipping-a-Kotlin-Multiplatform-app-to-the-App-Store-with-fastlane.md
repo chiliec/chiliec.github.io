@@ -1,6 +1,6 @@
 ---
 title: Shipping a Kotlin Multiplatform app to the App Store with an API key and fastlane
-date: 2026-09-30 18:00:00
+date: 2026-11-01 18:00:00
 tags: [kotlin-multiplatform, ios, fastlane, github-actions, app-store]
 categories:
 ---

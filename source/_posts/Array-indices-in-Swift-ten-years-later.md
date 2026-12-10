@@ -1,6 +1,6 @@
 ---
 title: "Array indices in Swift, ten years later: enumerated() gives you offsets"
-date: 2026-09-30 19:00:00
+date: 2026-11-09 19:00:00
 tags: [swift]
 categories:
 ---

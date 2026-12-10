@@ -1,6 +1,6 @@
 ---
 title: Backing up live SQLite without stopping the container, with VACUUM INTO
-date: 2026-10-01 14:00:00
+date: 2026-10-24 14:00:00
 tags: [sqlite, backup, bash, ops]
 categories:
 ---

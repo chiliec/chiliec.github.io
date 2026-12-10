@@ -1,6 +1,6 @@
 ---
 title: My CV is a YAML file
-date: 2026-09-30 14:00:00
+date: 2026-10-28 14:00:00
 tags: [cv, rendercv, github-actions]
 categories:
 ---
