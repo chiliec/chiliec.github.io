@@ -2,6 +2,7 @@
 title: Work with me
 layout: page
 lang: en
+description: "Three ways to work with Vladimir Babin: bring AI coding agents into your team, take a mobile app from idea to the App Store, or rescue an existing app."
 ---
 
 I take on a small number of projects at a time, remotely, for teams in any time zone (I'm in Bali, UTC+8). Each one starts with a short call: you describe the problem, I tell you honestly whether I'm the right person for it, and if I am, you get a written scope and a quote within two days.

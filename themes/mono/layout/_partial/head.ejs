@@ -5,16 +5,17 @@
     || (page.excerpt ? strip_html(page.excerpt).replace(/\s+/g, ' ').trim().slice(0, 160) : '')
     || config.description;
   var image = full_url_for('/og.png');
+  var canonical = full_url_for(page.path).replace(/index\.html$/, '');
 %>
 <title><%= page.title && page.title !== config.title ? page.title + ' · ' + config.title : config.title %></title>
 <meta name="description" content="<%= desc %>">
-<link rel="canonical" href="<%= full_url_for(page.path) %>">
+<link rel="canonical" href="<%= canonical %>">
 
 <meta property="og:type" content="<%= page.layout === 'post' ? 'article' : 'website' %>">
 <meta property="og:site_name" content="<%= config.title %>">
 <meta property="og:title" content="<%= page.title || config.title %>">
 <meta property="og:description" content="<%= desc %>">
-<meta property="og:url" content="<%= full_url_for(page.path) %>">
+<meta property="og:url" content="<%= canonical %>">
 <meta property="og:locale" content="<%= (page.lang || config.language) === 'ru' ? 'ru_RU' : 'en_US' %>">
 <meta property="og:image" content="<%= image %>">
 <meta property="og:image:width" content="1200">
