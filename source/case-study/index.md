@@ -2,6 +2,7 @@
 title: "Case study: AI agents that ship code maintainers merge"
 layout: page
 lang: en
+description: "Case study: an AI agent pipeline that sends fixes to open-source projects I don't own. What maintainers merge, what it costs, and how each change is verified."
 ---
 
 **In short:** since July 2026 I opened **455 pull requests** to **257 open-source repositories** I don't own, using an agent pipeline I built and run. Maintainers merged **247** of them in **149 repositories**, which is **74%** of the PRs they decided on. Since the fully unattended pipeline went live on Sep 30, that rate is **82%**. Model usage costs about **$6 per PR opened**.

@@ -2,6 +2,7 @@
 title: Vladimir Babin
 date: 2021-08-28 00:20:57
 layout: about
+description: "About Vladimir Babin: iOS and macOS engineer with 10+ years shipping production Apple software, now delivering with AI agents. Based in Bali, working remotely."
 tagline: Developer · Athlete · Musician
 
 sections:
@@ -56,4 +57,6 @@ sections:
       - name: CV
         url: /cv/Vladimir_Babin_CV.pdf
         target: _blank
+      - name: Work with me
+        url: /work-with-me/
 ---
