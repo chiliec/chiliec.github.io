@@ -4,9 +4,9 @@ layout: page
 lang: en
 ---
 
-**In short:** since July 2026 I opened **516 pull requests** to **289 open-source repositories** I don't own, using an agent pipeline I built and run. Maintainers merged **281** of them in **164 repositories**, which is **73%** of the PRs they decided on. Since the fully unattended pipeline went live on Sep 30, that rate is **82%**. Model usage costs about **$6 per PR opened**.
+**In short:** since July 2026 I opened **455 pull requests** to **257 open-source repositories** I don't own, using an agent pipeline I built and run. Maintainers merged **247** of them in **149 repositories**, which is **74%** of the PRs they decided on. Since the fully unattended pipeline went live on Sep 30, that rate is **82%**. Model usage costs about **$6 per PR opened**.
 
-This page covers only projects that allow AI-assisted contributions. Every merged PR is listed at the bottom, with a link. Data as of Dec 11, 2026.
+This page covers only projects whose contribution rules don't restrict AI-assisted work. Every merged PR is listed at the bottom, with a link. Data as of Dec 11, 2026.
 
 ## The problem
 
@@ -19,29 +19,29 @@ A pipeline that runs on its own, around the clock, on one small server:
 1. **Gate.** A script scans open issues across GitHub and drops anything unclear, design-level, already claimed, or impossible to verify on this machine. Since Sep 30 it has reviewed **8,271 issues** and passed only **202** (2.4%) to an agent.
 2. **Fix and prove.** The agent reproduces the bug, writes a test that fails, fixes the code, and shows the test passing. If it can't produce that proof, it drops the issue. A skipped run costs nothing; a wrong PR costs reputation.
 3. **Open the PR** in the project's own format: its PR template, changelog rules and commit style.
-4. **Respect the project.** Repositories whose rules forbid AI-assisted contributions are blocked. At most 2 open PRs per repository, a 60-day cooldown after a rejection, and no second PR to the same repository within 48 hours.
+4. **Respect the project.** Before any work starts, the gate reads each project's contribution rules and skips projects that restrict AI-assisted contributions. At most 2 open PRs per repository, a 60-day cooldown after a rejection, and no second PR to the same repository within 48 hours.
 5. **Follow up.** When a maintainer asks for changes, a separate scheduled job helps make them, then pushes and replies on the thread.
 
 Underneath: agent context files and conventions, a review protocol, session memory, model pinning with a fallback model, health checks, and failure tracking for every scheduled job.
 
 ## Results
 
-- **281 merged PRs** in **164 repositories**: Go (70), TypeScript (63), Python (52), Rust (44) and others.
-- **44 merges** in projects with **10,000+ stars**, and **115** in projects with 5,000+.
-- Median **2.3 days** from opening a PR to merge.
-- **103** PRs were closed without merging, most of them by maintainers.
-- **132 PRs** are still open and waiting for review.
+- **247 merged PRs** in **149 repositories**: Go (61), TypeScript (52), Python (46), Rust (43) and others.
+- **34 merges** in projects with **10,000+ stars**, and **94** in projects with 5,000+.
+- Median **2.2 days** from opening a PR to merge.
+- **87** PRs were closed without merging, most of them by maintainers.
+- **121 PRs** are still open and waiting for review.
 
 Selected merged PRs:
 
 | Project | Stars | Fix |
 |---|---|---|
-| [rclone](https://github.com/rclone/rclone/pull/9912) | 62k | Crash when creating an archive to stdout |
 | [Tencent WeKnora](https://github.com/Tencent/WeKnora/pull/2927) | 39k | Verify OIDC id_token signatures via JWKS (security) |
-| [Modular (Mojo)](https://github.com/modular/modular/pull/6978) | 30k | Abort on negative length in `List.shrink` |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) | 29k | Guard result downloads against SSRF (security) |
+| [Pascal editor](https://github.com/pascalorg/editor/pull/787) | 26k | Wrong JSON Schema dialect in MCP `tools/list` |
+| [witr](https://github.com/pranshuparmar/witr/pull/238) | 24k | CLI targets ignored in interactive mode |
+| [keploy](https://github.com/keploy/keploy/pull/4447) | 20k | Top-level JSON array bodies in contract tests |
 | [langchainjs](https://github.com/langchain-ai/langchainjs/pull/11625) | 18k | Recognize new reasoning models |
-| [telegraf](https://github.com/influxdata/telegraf/pull/20376) | 18k | Leaked SNMP connections on stop |
 | [direnv](https://github.com/direnv/direnv/pull/1622) | 16k | PowerShell export order bug |
 | [Leantime](https://github.com/Leantime/leantime/pull/3750) | 12k | Open redirect in 2FA verification (security) |
 | [node-canvas](https://github.com/Automattic/node-canvas/pull/2622) | 11k | Rounding error in `getImageData` |
@@ -54,8 +54,8 @@ Between Sep 30 and Dec 11 the pipeline ran **2,470** agent sessions, at an avera
 ## What I learned
 
 - **Proof beats confidence.** A failing-then-passing test is what gets the PR merged. Without one, I don't ship it.
-- **Most of the work is choosing what not to do.** 97.6% of the issues reviewed were rejected. After that strict gate went live on Sep 30, the merge rate rose from 73% overall to 82%.
-- **Respecting the reviewer is a technical requirement.** Following each project's AI policy, per-repository caps, cooldowns and the project's own PR format are what keep maintainers saying yes.
+- **Most of the work is choosing what not to do.** 97.6% of the issues reviewed were rejected. After that strict gate went live on Sep 30, the merge rate rose from 74% overall to 82%.
+- **Respecting the reviewer is a technical requirement.** Following each project's AI rules, per-repository caps, cooldowns and the project's own PR format are what keep maintainers saying yes.
 - **Operations matter as much as prompts.** Pinned models, a fallback model, health checks and cost tracking keep the system running unattended.
 
 ## What this means for your team
@@ -68,7 +68,6 @@ Contact: [vovababin@gmail.com](mailto:vovababin@gmail.com) · [Telegram](https:/
 
 Sorted by project stars.
 
-- [rclone/rclone](https://github.com/rclone/rclone/pull/9912) — archive: fix crash when creating archive to stdout - fixes #9910
 - [multica-ai/multica](https://github.com/multica-ai/multica/pull/8842) — fix(search): fold/unfold all comments on identifier URLs
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking/pull/6925) — fix: honor prefetch_search_topn above 5 in eager prefetch
 - [volcengine/OpenViking](https://github.com/volcengine/OpenViking/pull/6696) — fix(compile): accept preserve_complete in child preview hook
@@ -76,7 +75,6 @@ Sorted by project stars.
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot/pull/15856) — docs(env): document WEB_CONCURRENCY in .env.example
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura/pull/1279) — fix(cli): make --user-agent a global flag
 - [Tencent/WeKnora](https://github.com/Tencent/WeKnora/pull/2927) — fix: verify OIDC id_token signature via JWKS (Fixes #2799)
-- [modular/modular](https://github.com/modular/modular/pull/6978) — [stdlib] Abort on negative length in `List.shrink`
 - [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) — fix(external): guard Atlas Cloud result downloads against SSRF
 - [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10360) — fix(minimax-h3): stop the AdaLN overlay pinning its transformer file
 - [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10148) — fix(api): allow downloading the Uncategorized board
@@ -90,16 +88,8 @@ Sorted by project stars.
 - [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs/pull/11534) — fix(openai): route gpt-5.6-sol to Responses API
 - [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs/pull/11436) — fix(langchain): skip thought text blocks in ProviderStrategy.parse
 - [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs/pull/11419) — fix(openai): send content null (not []) for tool-call-only v1 assistant messages
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/20376) — fix(inputs.snmp): Close cached agent connections on stop
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/20269) — fix(inputs.netflow): Mask sampling mode bits in NetFlow v5 sampling_interval
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/20214) — fix(inputs.upsd): Stop gather from hanging on a stale UPS
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/20202) — fix(common.http): Apply timeout to OAuth2 token requests
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/20025) — fix(inputs.zookeeper): Skip unrecognized mntr lines
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/19975) — fix(inputs.s7comm): Reconnect after a failed handshake
-- [influxdata/telegraf](https://github.com/influxdata/telegraf/pull/19686) — fix(common.socket): Parse vsock CID and port from URL host
 - [leon-ai/leon](https://github.com/leon-ai/leon/pull/585) — fix(server): strip leftover &lt;think&gt; blocks in cleanUpResult
 - [flet-dev/flet](https://github.com/flet-dev/flet/pull/6777) — fix(components): use identity equality for ComponentOwned lifecycle objects (#6776)
-- [zauberzeug/nicegui](https://github.com/zauberzeug/nicegui/pull/6322) — Cancel awaited event when the client is deleted
 - [direnv/direnv](https://github.com/direnv/direnv/pull/1622) — pwsh: emit removals before assignments in export
 - [corsairdev/corsair](https://github.com/corsairdev/corsair/pull/828) — fix(teams): use constant-time comparison for clientState (#684)
 - [corsairdev/corsair](https://github.com/corsairdev/corsair/pull/827) — fix(fireflies): return error when webhook secret is missing (#710)
@@ -129,9 +119,6 @@ Sorted by project stars.
 - [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/6421) — fix(database): keep held init locks across close_all_databases
 - [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research/pull/6230) — fix(settings): type-strict comparison of redacted container leaves
 - [gtsteffaniak/filebrowser](https://github.com/gtsteffaniak/filebrowser/pull/2928) — Fix disk-usage overstatement on virtiofs bind mounts (#2894)
-- [saulpw/visidata](https://github.com/saulpw/visidata/pull/3236) — [vcf] fix loader halting on folded lines (#3233)
-- [nhost/nhost](https://github.com/nhost/nhost/pull/5268) — fix(auth): prevent panic in parseClaims on empty claim path
-- [nhost/nhost](https://github.com/nhost/nhost/pull/5028) — fix(constellation): resolve foreign_key_constraint_on against the exact constraint
 - [JetBrains/Exposed](https://github.com/JetBrains/Exposed/pull/2968) — docs: Note the single-thread dispatcher deadlock for JDBC suspendTransaction
 - [firebase/flutterfire](https://github.com/firebase/flutterfire/pull/18758) — fix(ai): keep auto-executed function turns in TemplateChatSession history
 - [firebase/flutterfire](https://github.com/firebase/flutterfire/pull/18705) — fix(auth,web): fail onWaitInitState instead of hanging when the first auth state is an error
@@ -139,16 +126,9 @@ Sorted by project stars.
 - [evilmartians/lefthook](https://github.com/evilmartians/lefthook/pull/1654) — fix: avoid slice aliasing between parallel jobs in nested groups
 - [evilmartians/lefthook](https://github.com/evilmartians/lefthook/pull/1622) — fix: give each use_stdin job its own stdin reader (shared CachedReader race)
 - [evilmartians/lefthook](https://github.com/evilmartians/lefthook/pull/1536) — docs: document files inheritance for grouped jobs
-- [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript/pull/25807) — fix(core): Only create Supabase db spans when there is a parent span
-- [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript/pull/25566) — fix(core): preserve span links through beforeSendSpan
-- [getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript/pull/24487) — fix(bun): Respect caller-supplied `runtime` option
 - [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker/pull/7534) — Report substitution errors in cli lint and server with custom error
 - [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker/pull/7503) — Report SQLite database lock on reads instead of "record not found"
 - [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker/pull/7210) — Fix infinite hook pagination loop on Bitbucket Cloud
-- [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral/pull/8334) — fix: guard trimResults against RangeError on exponent-like WMI strings (#8333)
-- [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral/pull/8310) — Detect Intel Standard Manageability devices in AMT scanner
-- [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral/pull/8290) — Fix isMaxType() never calling back on PostgreSQL
-- [Ylianst/MeshCentral](https://github.com/Ylianst/MeshCentral/pull/8190) — Prevent server crash on non-numeric TOTP token
 - [rrousselGit/riverpod](https://github.com/rrousselGit/riverpod/pull/4873) — fix(riverpod): prevent infinite loop in circular-dependency check (#4872)
 - [unovue/reka-ui](https://github.com/unovue/reka-ui/pull/3453) — fix(MonthPicker): use the short month in the cell accessible name
 - [unovue/reka-ui](https://github.com/unovue/reka-ui/pull/3269) — fix(RadioGroup): preserve arrow-key selection when keyup precedes deferred focus
@@ -171,7 +151,6 @@ Sorted by project stars.
 - [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis/pull/1562) — fix(web-ui): detect SELECT ... INTO after a backslash-escaped quote
 - [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis/pull/1172) — feat(editor): add Copy SQL Without Comments action
 - [TabularisDB/tabularis](https://github.com/TabularisDB/tabularis/pull/1116) — fix(i18n): apply system language when Language is set to Auto
-- [astropy/astropy](https://github.com/astropy/astropy/pull/20393) — Fix out-of-bounds read in fast sigma_clip when all values are rejected
 - [amber-lang/amber](https://github.com/amber-lang/amber/pull/1179) — fix(compiler): re-evaluate while condition each iteration
 - [amber-lang/amber](https://github.com/amber-lang/amber/pull/1170) — fix(std): temp_dir_create auto-delete removes every registered directory
 - [python/typeshed](https://github.com/python/typeshed/pull/16922) — [vobject] Update to ~=0.9.10
@@ -219,12 +198,10 @@ Sorted by project stars.
 - [ash-project/ash](https://github.com/ash-project/ash/pull/2947) — fix: return an invalid error for sort input that is not a string or list
 - [theagentrouter/agent-router](https://github.com/theagentrouter/agent-router/pull/2636) — fix(mcpproxy): match application/json ignoring charset parameter
 - [XRPLF/xrpl-dev-portal](https://github.com/XRPLF/xrpl-dev-portal/pull/3924) — TOML checker: show error message instead of crashing on missing/invalid toml
-- [apache/mahout](https://github.com/apache/mahout/pull/1475) — [QDP] Normalize QuantumDataLoader encoding names to canonical case
 - [c-ares/c-ares](https://github.com/c-ares/c-ares/pull/1435) — ares_process: only probe failed servers on QUERY requests
 - [carapace-sh/carapace-bin](https://github.com/carapace-sh/carapace-bin/pull/3773) — fix(npm): don't panic on search results without a description
 - [LargeModGames/spotatui](https://github.com/LargeModGames/spotatui/pull/800) — fix(library): refetching the first saved page drops stale later pages
 - [LargeModGames/spotatui](https://github.com/LargeModGames/spotatui/pull/620) — fix(tui): draw an empty titled table while library sections load
-- [kptdev/kpt](https://github.com/kptdev/kpt/pull/4750) — Accept scp-style and local upstream.git.repo values in Kptfile validation
 - [cloudflare/workers-oauth-provider](https://github.com/cloudflare/workers-oauth-provider/pull/323) — fix: keep createClient() clients permanent in updateClient()
 - [fluttercommunity/plus_plugins](https://github.com/fluttercommunity/plus_plugins/pull/3967) — fix(battery_plus): invoke client.close() on Linux batteryState getter
 - [unstablebuild/rune](https://github.com/unstablebuild/rune/pull/135) — Fix w stepping over empty lines in vi mode
@@ -242,21 +219,12 @@ Sorted by project stars.
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust/pull/10757) — [ISSUE #10714]✨Avoid quadratic-time hex decoding in string_to_bytes
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust/pull/10109) — [ISSUE #10063]📝Add Apache 2.0 headers in rocketmq-runtime
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust/pull/10076) — docs(admin-tui): add Apache 2.0 license header to rocketmq-admin-tui
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1166) — docs(backlog): point D39 and D44 at symbols and bring their counts up to date
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1157) — fix(connection-form): reset connection-scoped fields before applying a new edit target (#1156)
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1153) — docs(providers): state objectKinds in the capabilities section of five provider docs
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1137) — fix(kafka): report a malformed read request as a query error
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1090) — fix(trino): hold nextUri links to the connection's own origin
-- [libredb/libredb-studio](https://github.com/libredb/libredb-studio/pull/1035) — fix(schema-diff): emit ClickHouse MATERIALIZED/ALIAS/EPHEMERAL columns without DEFAULT in ADD COLUMN and CREATE TABLE
 - [mozilla/grcov](https://github.com/mozilla/grcov/pull/1532) — Report a clearer error when .gcda files are found without .gcno files
 - [Arize-ai/openinference](https://github.com/Arize-ai/openinference/pull/4153) — fix(portkey): record only caller-set params and surface tools from kwargs
 - [Arize-ai/openinference](https://github.com/Arize-ai/openinference/pull/4015) — fix(litellm): set ERROR status on streaming spans that fail mid-stream
 - [reticlehq/reticle](https://github.com/reticlehq/reticle/pull/1159) — fix(server): verify change answers unknown for a contradiction in unattributed flows (#1127)
 - [reticlehq/reticle](https://github.com/reticlehq/reticle/pull/1158) — fix(init): call a directory with only HTML a static page, not a wrong directory (#1152)
 - [reticlehq/reticle](https://github.com/reticlehq/reticle/pull/1157) — fix(init): --app names the ecosystem when the directory is not a JS project (#1153)
-- [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify/pull/577) — Stop concurrent downloads corrupting the shared cookies.txt
-- [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify/pull/457) — Keep the Queue tab put while a batch downloads
-- [henriquesebastiao/downtify](https://github.com/henriquesebastiao/downtify/pull/413) — Fix reconcile removing valid slskd leave-in-place tracks
 - [marcosnils/bin](https://github.com/marcosnils/bin/pull/308) — fix(assets): name bare bzip2/xz binaries after the asset
 - [emoon/rust_minifb](https://github.com/emoon/rust_minifb/pull/443) — Fix numpad keys dropped on X11 with NumLock off
 - [emoon/rust_minifb](https://github.com/emoon/rust_minifb/pull/428) — fix: include payload in Error Display impl (#426)
@@ -270,7 +238,6 @@ Sorted by project stars.
 - [nih-at/libzip](https://github.com/nih-at/libzip/pull/692) — Fix changing compression method of encrypted entries
 - [nih-at/libzip](https://github.com/nih-at/libzip/pull/665) — Mark newly added entries deleted when unchanged
 - [lune-org/lune](https://github.com/lune-org/lune/pull/419) — Fix CFrame.lookAt producing incorrect rotations
-- [pallets-eco/flask-debugtoolbar](https://github.com/pallets-eco/flask-debugtoolbar/pull/307) — Fix SQL SELECT/EXPLAIN views with SQLAlchemy 2
 - [HtmlUnit/htmlunit](https://github.com/HtmlUnit/htmlunit/pull/1189) — Respect the force argument in DOMTokenList.toggle()
 - [HtmlUnit/htmlunit](https://github.com/HtmlUnit/htmlunit/pull/1177) — MockWebConnection: implement Serializable
 - [vas3k/vas3k.club](https://github.com/vas3k/vas3k.club/pull/1506) — Preserve type/ordering when searching from the topbar (#1206)
@@ -317,7 +284,6 @@ Sorted by project stars.
 - [at-wat/ebml-go](https://github.com/at-wat/ebml-go/pull/225) — Reject invalid fixed-lace size in NewFixedUnlacer
 - [gomlx/go-huggingface](https://github.com/gomlx/go-huggingface/pull/57) — safetensors: bounds-check tensor data_offsets before slicing
 - [zodl-inc/zodl-ios](https://github.com/zodl-inc/zodl-ios/pull/2043) — fix(utils): guard Array.chunked against non-positive size
-- [lirantal/anti-trojan-source](https://github.com/lirantal/anti-trojan-source/pull/37) — fix(cli): guard process.stdin.unref for non-TTY environments
 - [dbeaver/dbeaver-jdbc-libsql](https://github.com/dbeaver/dbeaver-jdbc-libsql/pull/64) — fix(libsql): correct escape() no-quote guard (was == 1, should be == -1)
 - [aquasecurity/trivy-checks](https://github.com/aquasecurity/trivy-checks/pull/594) — fix(GCP-0039): allow TLS 1.3
 - [KSD-CO/rust-rule-engine](https://github.com/KSD-CO/rust-rule-engine/pull/95) — Return an error instead of panicking on non-numeric operands

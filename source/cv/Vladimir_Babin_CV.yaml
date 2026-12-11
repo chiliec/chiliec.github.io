@@ -14,7 +14,7 @@ cv:
 
   sections:
     Summary:
-      - "I set up AI coding agents that ship code maintainers accept: agent context, verification gates, review loops, cost and reliability controls. Since July 2026 I opened [516 pull requests](https://chiliec.github.io/case-study/) to 289 outside open-source repositories through my agent pipeline; maintainers merged 73% of those they decided on, 82% since it went fully unattended on Sep 30."
+      - "I set up AI coding agents that ship code maintainers accept: agent context, verification gates, review loops, cost and reliability controls. Since July 2026 I opened [455 pull requests](https://chiliec.github.io/case-study/) to 257 outside open-source repositories through my agent pipeline; maintainers merged 74% of those they decided on, 82% since it went fully unattended on Sep 30."
 
     Experience:
       - company: Independent
@@ -23,8 +23,8 @@ cv:
         start_date: 2026-07
         end_date: present
         highlights:
-          - "Built and run an autonomous pull-request pipeline: a gate screens open issues (8,271 reviewed since Sep 30, 2.4% picked) and skips projects that forbid AI contributions, an agent fixes the bug, proves it with a failing-then-passing test, and opens the PR; per-repo caps and cooldowns protect maintainer goodwill."
-          - "Result: 281 PRs merged in 164 repositories (Go, TypeScript, Python, Rust), 44 of them in projects with 10k+ stars — [rclone](https://github.com/rclone/rclone/pull/9912), [direnv](https://github.com/direnv/direnv/pull/1622), [langchainjs](https://github.com/langchain-ai/langchainjs/pull/11625), [telegraf](https://github.com/influxdata/telegraf/pull/20376), security fixes in [InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) (SSRF) and [Tencent WeKnora](https://github.com/Tencent/WeKnora/pull/2927) (OIDC signature check). Median 2.3 days from PR to merge."
+          - "Built and run an autonomous pull-request pipeline: a gate screens open issues (8,271 reviewed since Sep 30, 2.4% picked) and skips projects whose rules restrict AI contributions, an agent fixes the bug, proves it with a failing-then-passing test, and opens the PR; per-repo caps and cooldowns protect maintainer goodwill."
+          - "Result: 247 PRs merged in 149 repositories (Go, TypeScript, Python, Rust), 34 of them in projects with 10k+ stars — [langchainjs](https://github.com/langchain-ai/langchainjs/pull/11625), [keploy](https://github.com/keploy/keploy/pull/4447), [direnv](https://github.com/direnv/direnv/pull/1622), [Leantime](https://github.com/Leantime/leantime/pull/3750), security fixes in [InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) (SSRF) and [Tencent WeKnora](https://github.com/Tencent/WeKnora/pull/2927) (OIDC signature check). Median 2.2 days from PR to merge."
           - "About $6 of model spend per PR opened, 13-minute average agent run; scheduled agents with health checks, model pinning and fallback. Same workflow shipped four apps to the App Store in ten weeks (SwiftUI, Kotlin Multiplatform)."
 
       - company: "[Axveer](https://axveer.io)"
