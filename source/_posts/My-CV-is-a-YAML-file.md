@@ -63,7 +63,7 @@ The GitHub Actions workflow that builds this Hexo site also renders the CVs:
     cd ./source/cv/
     rendercv render Vladimir_Babin_CV.yaml
     cp -r rendercv_output/* ../../public/cv/
-    rendercv render Vladimir_Babin_CV_KMP.yaml -pdf ../../public/cv-kmp/Vladimir_Babin_Cross_Platform_Mobile_Engineer.pdf
+    rendercv render Vladimir_Babin_CV_KMP.yaml -pdf ../../public/kmp/cv/Vladimir_Babin_Cross_Platform_Mobile_Engineer.pdf
     # ...and so on for each variant
 ```
 
