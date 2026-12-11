@@ -41,7 +41,7 @@ jobs:
       - name: Render CV
         run: |
           cd ./source/cv/
-          mkdir -p ../../public/cv ../../public/cv-kmp ../../public/cv-fullstack ../../public/cv-ai
+          mkdir -p ../../public/cv ../../public/cv-kmp ../../public/cv-fullstack ../../public/cv-ai ../../public/cv-agentic
           # Default CV (architecture-led, agent-driven delivery) → original /cv/ output (PDF, PNG, MD, HTML, source yaml)
           rendercv render Vladimir_Babin_CV.yaml
           cp -r rendercv_output/* ../../public/cv/
@@ -50,11 +50,13 @@ jobs:
           rendercv render Vladimir_Babin_CV_KMP.yaml       -pdf ../../public/cv-kmp/Vladimir_Babin_Cross_Platform_Mobile_Engineer.pdf
           rendercv render Vladimir_Babin_CV_FullStack.yaml -pdf ../../public/cv-fullstack/Vladimir_Babin_Full_Stack_Engineer.pdf
           rendercv render Vladimir_Babin_CV_AI.yaml        -pdf ../../public/cv-ai/Vladimir_Babin_AI_Engineer_Claude.pdf
+          rendercv render Vladimir_Babin_CV_Agentic.yaml   -pdf ../../public/cv-agentic/Vladimir_Babin_Agentic_Delivery.pdf
           cp Vladimir_Babin_CV_KMP.yaml       ../../public/cv-kmp/
           cp Vladimir_Babin_CV_FullStack.yaml ../../public/cv-fullstack/
           cp Vladimir_Babin_CV_AI.yaml        ../../public/cv-ai/
+          cp Vladimir_Babin_CV_Agentic.yaml   ../../public/cv-agentic/
           # Shared design block lives in design.yaml (referenced via settings.render_command.design)
-          for d in cv cv-kmp cv-fullstack cv-ai; do cp design.yaml ../../public/$d/; done
+          for d in cv cv-kmp cv-fullstack cv-ai cv-agentic; do cp design.yaml ../../public/$d/; done
 
       - name: Copy resources
         run: |
