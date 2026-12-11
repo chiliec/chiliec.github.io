@@ -80,7 +80,7 @@ It would be natural to think a pull request that takes a month had a long review
 - the median number of comments was one
 - ten had one comment or none, and five were merged with no review recorded at all
 
-They sat in a queue, and one day someone got to them. The [node-canvas rounding fix](https://github.com/Automattic/node-canvas/pull/2622) waited 54 days. It is 17 lines, and it has no comments and one review.
+They sat in a queue, and one day someone got to them. The [node-canvas rounding fix](/post/252-comes-back-as-251-rounding-down-twice-in-node-canvas/) waited 54 days. It is 17 lines, and it has no comments and one review.
 
 Long reviews do exist and they look different. The 26 pull requests with four or more submitted reviews (GitHub counts each batch of review comments, from people and bots alike) had a median of 10.8 days, and only one of them was merged within a day. That is time spent working, and those are the ones I learn the most from.
 
