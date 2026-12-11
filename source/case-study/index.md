@@ -7,7 +7,9 @@ description: "Case study: an AI agent pipeline that sends fixes to open-source p
 
 **In short:** since July 2026 I opened **455 pull requests** to **257 open-source repositories** I don't own, using an agent pipeline I built and run. Maintainers merged **247** of them in **149 repositories**, which is **74%** of the PRs they decided on. Since the fully unattended pipeline went live on Sep 30, that rate is **82%**. Model usage costs about **$6 per PR opened**.
 
-This page covers only projects whose contribution rules don't restrict AI-assisted work. Every merged PR is listed at the bottom, with a link. Data as of Dec 11, 2026.
+This page covers only projects whose contribution rules didn't restrict AI-assisted work when the pipeline checked them. Every merged PR is listed at the bottom, with a link. Data as of Dec 11, 2026.
+
+Counting every project I sent a PR to, including the ones left out here, the totals are 556 opened, 299 merged and 114 closed. Separate posts cover [why the closed ones were closed](/post/What-114-closed-pull-requests-had-in-common/) and [what 311 projects' rules say about AI](/post/What-311-open-source-projects-say-about-AI-contributions/).
 
 ## The problem
 
@@ -29,7 +31,7 @@ Underneath: agent context files and conventions, a review protocol, session memo
 
 - **247 merged PRs** in **149 repositories**: Go (61), TypeScript (52), Python (46), Rust (43) and others.
 - **34 merges** in projects with **10,000+ stars**, and **94** in projects with 5,000+.
-- Median **2.2 days** from opening a PR to merge.
+- Median **2.2 days** from opening a PR to merge. [The full distribution](/post/Time-to-merge-for-247-pull-requests-in-149-repositories/) has its own post.
 - **87** PRs were closed without merging, most of them by maintainers.
 - **121 PRs** are still open and waiting for review.
 
@@ -37,7 +39,7 @@ Selected merged PRs:
 
 | Project | Stars | Fix |
 |---|---|---|
-| [Tencent WeKnora](https://github.com/Tencent/WeKnora/pull/2927) | 39k | Verify OIDC id_token signatures via JWKS (security) |
+| [Obscura](https://github.com/h4ckf0r0day/obscura/pull/1279) | 40k | `--user-agent` not accepted as a global CLI flag |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) | 29k | Guard result downloads against SSRF (security) |
 | [Pascal editor](https://github.com/pascalorg/editor/pull/787) | 26k | Wrong JSON Schema dialect in MCP `tools/list` |
 | [witr](https://github.com/pranshuparmar/witr/pull/238) | 24k | CLI targets ignored in interactive mode |
@@ -56,7 +58,7 @@ Between Sep 30 and Dec 11 the pipeline ran **2,470** agent sessions, at an avera
 
 - **Proof beats confidence.** A failing-then-passing test is what gets the PR merged. Without one, I don't ship it.
 - **Most of the work is choosing what not to do.** 97.6% of the issues reviewed were rejected. After that strict gate went live on Sep 30, the merge rate rose from 74% overall to 82%.
-- **Respecting the reviewer is a technical requirement.** Following each project's AI rules, per-repository caps, cooldowns and the project's own PR format are what keep maintainers saying yes.
+- **Respecting the reviewer is a technical requirement.** Following each project's AI rules, per-repository caps, cooldowns and the project's own PR format are what keep maintainers saying yes. The rules also move: one project that merged a fix in September added a rule against unattended agent PRs in December, so the check has to run before every PR.
 - **Operations matter as much as prompts.** Pinned models, a fallback model, health checks and cost tracking keep the system running unattended.
 
 ## What this means for your team
