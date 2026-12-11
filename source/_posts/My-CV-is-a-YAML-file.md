@@ -4,7 +4,7 @@ date: 2026-10-18 16:00:00
 tags: [cv, rendercv, github-actions]
 categories:
 ---
-My CV has no `.docx`, no Figma file, and no "final_v3_really_final.pdf". It's a YAML file in the same repo as this site. Every push to `master` renders it into a PDF and publishes it at a stable URL. There are four versions of it for different roles, and each one has to fit on exactly one page. Here's how that works and why I like it. <!-- more -->
+My CV has no `.docx`, no Figma file, and no "final_v3_really_final.pdf". It's a YAML file in the same repo as this site. Every push to `master` renders it into a PDF and publishes it at a stable URL. There are five versions of it for different roles, and each one has to fit on exactly one page. Here's how that works and why I like it. <!-- more -->
 
 ## The setup
 
@@ -26,9 +26,9 @@ cv:
 
 No layout, no fonts, no margins — just facts. The design lives separately.
 
-## Four variants, one design
+## Five variants, one design
 
-I apply to different kinds of roles: native Apple, cross-platform mobile, full-stack, AI engineering. The same experience deserves different emphasis for each, so there are four files:
+I apply to different kinds of roles: agentic delivery, native Apple, cross-platform mobile, full-stack, AI engineering. The same experience deserves different emphasis for each, so there are five files:
 
 ```
 source/cv/
@@ -78,7 +78,7 @@ A few details that turned out to matter:
 
 Every variant must be exactly one page. That constraint does more editing than I do.
 
-Typst breaks pages atomically: add one bullet, and the whole Skills + Education block jumps to page two. So every change goes through the same loop: render all four variants, count pages, look at the PNG preview to see what spilled over, cut. The first time I fit the main CV onto one page, it was typography only — margins, 9.5pt body text, tighter line spacing — without removing a single bullet. Since then, every new line has had to push an old one out.
+Typst breaks pages atomically: add one bullet, and the whole Skills + Education block jumps to page two. So every change goes through the same loop: render all five variants, count pages, look at the PNG preview to see what spilled over, cut. The first time I fit the main CV onto one page, it was typography only — margins, 9.5pt body text, tighter line spacing — without removing a single bullet. Since then, every new line has had to push an old one out.
 
 That's the point. A one-page limit forces the question "is this bullet better than the one it replaces?" on every edit.
 
