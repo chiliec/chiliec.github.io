@@ -19,7 +19,7 @@ A pipeline that runs on its own, around the clock, on one small server:
 1. **Gate.** A script scans open issues across GitHub and drops anything unclear, design-level, already claimed, or impossible to verify on this machine. Since Sep 30 it has reviewed **8,271 issues** and passed only **202** (2.4%) to an agent.
 2. **Fix and prove.** The agent reproduces the bug, writes a test that fails, fixes the code, and shows the test passing. If it can't produce that proof, it drops the issue. A skipped run costs nothing; a wrong PR costs reputation.
 3. **Open the PR** in the project's own format: its PR template, changelog rules and commit style.
-4. **Respect the project.** Before any work starts, the gate reads each project's contribution rules and skips projects that restrict AI-assisted contributions. At most 2 open PRs per repository, a 60-day cooldown after a rejection, and no second PR to the same repository within 48 hours.
+4. **Respect the project.** Before any work starts, the gate reads each project's contribution rules and skips projects that restrict AI-assisted contributions. At most 3 open PRs per repository, a 60-day cooldown after a rejection, and no second PR to the same repository within 48 hours.
 5. **Follow up.** When a maintainer asks for changes, a separate scheduled job helps make them, then pushes and replies on the thread.
 
 Underneath: agent context files and conventions, a review protocol, session memory, model pinning with a fallback model, health checks, and failure tracking for every scheduled job.
