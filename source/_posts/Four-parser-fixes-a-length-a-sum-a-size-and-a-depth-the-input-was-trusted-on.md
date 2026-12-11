@@ -6,7 +6,7 @@ categories:
 ---
 A binary format describes itself. A PDF stream says how long it is, a font says where its tables start, a protobuf message says that another message is nested inside it. In September and October I fixed four parsers in three libraries, two in Go and one in Rust, that took such a statement from the input and acted on it before checking it against anything. Each could be crashed by a file of a few hundred bytes. <!-- more -->
 
-This is the same family as the [H.264 decoder bugs](https://github.com/Eyevinn/hi264/pull/24) I fixed in the same weeks, where the first of three bugs was an allocation sized by the file.
+This is the same family as the [H.264 decoder bugs](/post/Fuzzing-an-H-264-decoder-in-Go-an-out-of-memory-a-panic-and-a-hang/) I wrote about earlier, where the first of three bugs was an allocation sized by the file.
 
 ## A length: nine gigabytes for a 485-byte PDF
 
