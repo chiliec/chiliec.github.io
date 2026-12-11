@@ -4,7 +4,7 @@ date: 2026-10-18 16:00:00
 tags: [cv, rendercv, github-actions]
 categories:
 ---
-My CV has no `.docx`, no Figma file, and no "final_v3_really_final.pdf". It's a YAML file in the same repo as this site. Every push to `master` renders it into a PDF and publishes it at a stable URL. There are four versions of it for different roles, and each one has to fit on exactly one page. Here's how that works and why I like it. <!-- more -->
+My CV has no `.docx`, no Figma file, and no "final_v3_really_final.pdf". It's a YAML file in the same repo as this site. Every push to `master` renders it into a PDF and publishes it at a stable URL. There are five versions of it for different roles, and each one has to fit on exactly one page. Here's how that works and why I like it. <!-- more -->
 
 ## The setup
 
@@ -26,14 +26,15 @@ cv:
 
 No layout, no fonts, no margins — just facts. The design lives separately.
 
-## Four variants, one design
+## Five variants, one design
 
-I apply to different kinds of roles: native Apple, cross-platform mobile, full-stack, AI engineering. The same experience deserves different emphasis for each, so there are four files:
+I apply to different kinds of roles: agentic delivery, native Apple, cross-platform mobile, full-stack, AI engineering. The same experience deserves different emphasis for each, so there are five files:
 
 ```
 source/cv/
 ├── design.yaml                     # theme, fonts, colours, margins
-├── Vladimir_Babin_CV.yaml          # main: Apple platforms + agent-driven delivery
+├── Vladimir_Babin_CV.yaml          # main: agentic software delivery
+├── Vladimir_Babin_CV_iOS.yaml      # iOS and macOS
 ├── Vladimir_Babin_CV_KMP.yaml      # cross-platform mobile
 ├── Vladimir_Babin_CV_FullStack.yaml
 └── Vladimir_Babin_CV_AI.yaml
@@ -70,14 +71,14 @@ A few details that turned out to matter:
 
 - **Pin the version.** RenderCV's CLI changes between releases; a flag that worked in one version fails in the next. `==2.8` means the CV renders the same way next year.
 - **Stable URLs.** The main CV always lives at `/cv/Vladimir_Babin_CV.pdf`. That's the link I put in job applications and profiles. Update the YAML, push, and every link I've ever sent now points to the new version.
-- **Don't break old links.** When I merged the iOS and TON variants into others, their URLs (`/cv-ios/`, `/cv-ton/`) became tiny HTML redirects to the successors. Someone who got the link a month ago still lands on a real CV.
+- **Don't break old links.** When I merged the TON variant into another, its URL (`/cv-ton/`) became a tiny HTML redirect to the successor. Someone who got the link a month ago still lands on a real CV.
 - **Publish the source.** The YAML is copied next to each PDF. Anyone curious can see exactly what the CV is made of.
 
 ## The one-page rule
 
 Every variant must be exactly one page. That constraint does more editing than I do.
 
-Typst breaks pages atomically: add one bullet, and the whole Skills + Education block jumps to page two. So every change goes through the same loop: render all four variants, count pages, look at the PNG preview to see what spilled over, cut. The first time I fit the main CV onto one page, it was typography only — margins, 9.5pt body text, tighter line spacing — without removing a single bullet. Since then, every new line has had to push an old one out.
+Typst breaks pages atomically: add one bullet, and the whole Skills + Education block jumps to page two. So every change goes through the same loop: render all five variants, count pages, look at the PNG preview to see what spilled over, cut. The first time I fit the main CV onto one page, it was typography only — margins, 9.5pt body text, tighter line spacing — without removing a single bullet. Since then, every new line has had to push an old one out.
 
 That's the point. A one-page limit forces the question "is this bullet better than the one it replaces?" on every edit.
 

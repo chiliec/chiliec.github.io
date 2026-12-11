@@ -1,6 +1,6 @@
 cv:
   name: Vladimir Babin
-  headline: "Senior iOS Engineer (iOS & macOS, Swift, SwiftUI) · Architecture-led, agent-driven delivery · Remote since 2015"
+  headline: "AI Engineer — Agentic Software Delivery (Claude Code, autonomous coding agents) · 11 years shipping production apps"
   location: Bali, Indonesia (UTC+8)
   email: vovababin@gmail.com
   website: https://chiliec.github.io/portfolio
@@ -14,20 +14,18 @@ cv:
 
   sections:
     Summary:
-      - Senior iOS engineer, 11 years shipping native Apple apps in Swift and Objective-C — healthcare, blockchain, client work.
-      - Architecture-first — I own system design, specs, and acceptance criteria, direct AI coding agents through implementation, and write the concurrency- and platform-critical code myself. Every merge is my call.
+      - "I set up AI coding agents that ship code maintainers accept: agent context, verification gates, review loops, cost and reliability controls. Since July 2026 I opened [455 pull requests](https://chiliec.github.io/case-study/) to 257 outside open-source repositories through my agent pipeline; maintainers merged 74% of those they decided on, 82% since it went fully unattended on Sep 30."
 
     Experience:
       - company: Independent
-        position: Software Engineer
+        position: AI Engineer, Agentic Delivery
         location: Remote
         start_date: 2026-07
         end_date: present
         highlights:
-          - "Took four apps from idea to the App Store in ten weeks — three on Kotlin Multiplatform/Compose for iOS and Android ([BaliSurf](https://github.com/chiliec/balisurf), [SLOVO](https://github.com/chiliec/slovo), [Lancar](https://github.com/chiliec/indonesian-app)), one pure SwiftUI/SwiftData ([Callback](https://github.com/chiliec/Callback))."
-          - "[TalkNative](https://github.com/chiliec/TalkNative) — on-device iOS text enhancer on Apple Foundation Models ([App Store](https://apps.apple.com/us/app/talknative-ai/id6815671273)), four Swift packages each with its own tests; [ClaudeBar](https://github.com/chiliec/ClaudeBar) — native macOS menu-bar app, signed, notarized, shipped via Homebrew."
-          - "Built the agent context layer — conventions, review protocol, session memory ([obsidian-memory](https://github.com/chiliec/obsidian-memory))."
-          - "[380+ merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Achiliec+-user%3Achiliec+-org%3Aviz-cx+-org%3ANxtGnSft+-org%3AAxveer+-org%3AAxveer-East+-org%3AVIZ-Blockchain+-org%3Acube-worlds+-user%3AMaxmarok+-org%3ASymplastLLC&type=pullrequests) in 200+ open-source projects — [rclone](https://github.com/rclone/rclone/pull/9912), [eslint](https://github.com/eslint/eslint/pull/21322), [telegraf](https://github.com/influxdata/telegraf/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [langchainjs](https://github.com/langchain-ai/langchainjs/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [Sentry](https://github.com/getsentry/sentry-javascript/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector-contrib/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec), [c-ares](https://github.com/c-ares/c-ares/pull/1435), [libzip](https://github.com/nih-at/libzip/pulls?q=is%3Apr+is%3Amerged+author%3Achiliec)."
+          - "Built and run an autonomous pull-request pipeline: a gate screens open issues (8,271 reviewed since Sep 30, 2.4% picked) and skips projects whose rules restrict AI contributions, an agent fixes the bug, proves it with a failing-then-passing test, and opens the PR; per-repo caps and cooldowns protect maintainer goodwill."
+          - "Result: 247 PRs merged in 149 repositories (Go, TypeScript, Python, Rust), 34 of them in projects with 10k+ stars — [langchainjs](https://github.com/langchain-ai/langchainjs/pull/11625), [keploy](https://github.com/keploy/keploy/pull/4447), [direnv](https://github.com/direnv/direnv/pull/1622), [Leantime](https://github.com/Leantime/leantime/pull/3750), security fixes in [InvokeAI](https://github.com/invoke-ai/InvokeAI/pull/10394) (SSRF) and [Tencent WeKnora](https://github.com/Tencent/WeKnora/pull/2927) (OIDC signature check). Median 2.2 days from PR to merge."
+          - "About $6 of model spend per PR opened, 13-minute average agent run; scheduled agents with health checks, model pinning and fallback. Same workflow shipped four apps to the App Store in ten weeks (SwiftUI, Kotlin Multiplatform)."
 
       - company: "[Axveer](https://axveer.io)"
         position: Software Engineer
@@ -35,8 +33,7 @@ cv:
         start_date: 2026-03
         end_date: 2026-07
         highlights:
-          - Carried multiple client iOS engagements concurrently — set architecture and acceptance criteria, directed AI agents.
-          - Kickoff to first TestFlight build in weeks per project, owning signing and release; SwiftUI or shared KMP modules.
+          - "Built and ran a Claude-powered Telegram and WhatsApp work-chat agent (TypeScript, Claude API tool use, Deepgram speech-to-text): summaries, Linear issue drafting, image analysis, cited Q&A over chat history."
 
       - company: "[Artwell](https://www.artwell.ru)"
         position: Senior iOS Developer
@@ -44,8 +41,7 @@ cv:
         start_date: 2024-06
         end_date: 2025-12
         highlights:
-          - Owned a production SwiftUI iOS app end to end — state-driven UI with real-time updates (Combine, async/await).
-          - Integrated TON blockchain and smart-contract state, parsing on-chain data and handling async updates.
+          - Owned a production SwiftUI app end to end, including TON blockchain integration and real-time on-chain data.
 
       - company: "[Symplast](https://symplast.com)"
         position: Senior iOS/macOS Developer
@@ -53,10 +49,8 @@ cv:
         start_date: 2021-10
         end_date: 2024-05
         highlights:
-          - "Built iOS/macOS healthcare apps used daily in US plastic-surgery clinics — EHR, messaging, video consults ([App Store](https://apps.apple.com/us/app/symplast-practice/id965799573))."
-          - Led a 100k+ line Objective-C to Swift migration onto modular MVVM/Clean Architecture; cut crash rate ~40%.
-          - Built reactive data pipelines (Combine, Swift Concurrency, GCD) removing a class of race conditions; offline-first sync.
-          - Drove code reviews and architectural decisions, mentoring junior developers.
+          - "Healthcare apps used daily in US clinics: EHR, secure messaging, video, offline-first sync ([App Store](https://apps.apple.com/us/app/symplast-practice/id965799573))."
+          - Led a 100k+ line Objective-C to Swift migration onto a modular architecture; cut crash rate about 40%; mentored junior developers.
 
       - company: "[Pro IT](https://proitr.ru)"
         position: iOS Developer
@@ -64,21 +58,13 @@ cv:
         start_date: 2015-02
         end_date: 2021-10
         highlights:
-          - Shipped native iOS apps for enterprise and government clients (UIKit, REST); Fastlane/CI releases; mentored juniors.
+          - Native iOS apps for enterprise and government clients; internal tools in Python, Go, TypeScript and PHP.
 
     Technical Skills:
-      - label: Languages & UI
-        details: Swift, SwiftUI, UIKit, Kotlin Multiplatform (KMP), Compose Multiplatform
-      - label: Concurrency
-        details: Swift Concurrency (async/await, Actors, Sendable, MainActor), Combine, GCD
-      - label: Architecture
-        details: MVVM, Clean Architecture, modularization, SPM
-      - label: Data & Networking
-        details: Core Data, SwiftData, SQLite, Keychain, offline-first sync, URLSession, Codable
-      - label: Testing & CI/CD
-        details: XCTest, Swift Testing, Xcode, Instruments, App Store Connect, TestFlight, notarization, Fastlane, GitHub Actions
-      - label: AI
-        details: Apple Foundation Models (on-device), Claude Code, spec-driven development, agent context engineering
+      - label: Agentic / AI
+        details: Claude Code skills and plugins, MCP, multi-agent delegation, context engineering, Claude API tool use, cost control, Apple Foundation Models
+      - label: Languages & infra
+        details: Swift, TypeScript, Node.js, Python, Go, Kotlin Multiplatform, Rust (fixes); GitHub Actions, Docker/Kamal, PostgreSQL, SQLite
       - label: Languages (spoken)
         details: English — B2 (upper-intermediate); Russian — native
 
