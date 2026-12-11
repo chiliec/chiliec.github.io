@@ -9,7 +9,7 @@ description: "Case study: an AI agent pipeline that sends fixes to open-source p
 
 This page covers only projects whose contribution rules didn't restrict AI-assisted work when the pipeline checked them. Every merged PR is listed at the bottom, with a link. Data as of Dec 11, 2026.
 
-Counting every project I sent a PR to, including the ones left out here, the totals are 556 opened, 299 merged and 114 closed. Separate posts cover [why the closed ones were closed](/post/What-114-closed-pull-requests-had-in-common/) and [what 311 projects' rules say about AI](/post/What-311-open-source-projects-say-about-AI-contributions/).
+Counting every project I sent a PR to, including the ones left out here, the totals are 556 opened, 299 merged and 114 closed. A separate post covers [why the closed ones were closed](/post/What-114-closed-pull-requests-had-in-common/).
 
 ## The problem
 
