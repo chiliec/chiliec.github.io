@@ -27,12 +27,12 @@ I take on a small number of projects at a time, remotely, for teams in any time 
 **You get:**
 - An iOS app in Swift and SwiftUI, or iOS and Android from one codebase with Kotlin Multiplatform.
 - Architecture that survives the next year of changes, with tests.
-- App Store and Google Play release handled: signing, review, store listing.
+- App Store release handled: signing, review, store listing.
 - The source code and everything needed to keep building.
 
 **Timeline:** usually 4 to 8 weeks for a first release.
 
-**Proof:** I took four apps from idea to the App Store in ten weeks. [See them](/apps/).
+**Proof:** I took six apps from idea to the App Store since July 2026. [See them](/apps/).
 
 ## 3. Rescue an existing app
 
