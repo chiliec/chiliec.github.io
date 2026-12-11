@@ -60,7 +60,7 @@ Between Sep 30 and Dec 11 the pipeline ran **2,470** agent sessions, at an avera
 
 ## What this means for your team
 
-I help product teams bring this way of working into their own codebase in 4–8 weeks: agent context for your repository, verification gates in CI, review rules, and cost controls. I measure success by merged, working code, not by demos.
+I help product teams bring this way of working into their own codebase in 4–8 weeks: agent context for your repository, verification gates in CI, review rules, and cost controls. I measure success by merged, working code, not by demos. [Here is how a project works](/work-with-me/).
 
 Contact: [vovababin@gmail.com](mailto:vovababin@gmail.com) · [Telegram](https://t.me/babin) · [LinkedIn](https://linkedin.com/in/vovababin)
 
