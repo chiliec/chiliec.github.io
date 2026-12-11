@@ -61,6 +61,9 @@ jobs:
       - name: Copy resources
         run: |
           cp -r ./resources/* ./public/
+          # Portfolio bypasses Hexo, so add it to the sitemap by hand
+          sed -i 's|</urlset>|  <url><loc>https://chiliec.github.io/portfolio/</loc></url>\n</urlset>|' ./public/sitemap.xml
+          grep -q '/portfolio/</loc>' ./public/sitemap.xml
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
