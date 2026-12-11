@@ -6,4 +6,27 @@
   <div class="post-body">
     <%- page.content %>
   </div>
+  <%
+    // Related: most shared tags first, newer first on ties.
+    var names = page.tags.map(function (t) { return t.name; });
+    var related = site.posts.toArray()
+      .filter(function (p) { return p.path !== page.path; })
+      .map(function (p) { return { post: p, n: p.tags.filter(function (t) { return names.indexOf(t.name) !== -1; }).length }; })
+      .filter(function (x) { return x.n; })
+      .sort(function (a, b) { return b.n - a.n || b.post.date - a.post.date; })
+      .slice(0, 3);
+  %>
+  <% if (related.length) { %>
+  <aside class="post-related" aria-labelledby="related-title">
+    <h2 id="related-title">Related posts</h2>
+    <ul class="post-list">
+      <% related.forEach(function (x) { %>
+        <li class="post-list-item">
+          <%- partial('_partial/post-meta', { post: x.post }) %>
+          <a class="post-list-title" href="<%- url_for(x.post.path) %>" lang="<%= x.post.lang || config.language %>"><%= x.post.title %></a>
+        </li>
+      <% }) %>
+    </ul>
+  </aside>
+  <% } %>
 </article>

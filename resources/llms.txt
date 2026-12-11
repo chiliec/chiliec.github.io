@@ -1,0 +1,31 @@
+# Vladimir Babin
+
+> Senior software engineer with 10+ years on Apple platforms (iOS, macOS; Swift, SwiftUI, Kotlin Multiplatform). I design the architecture and write the specs, then direct AI coding agents to deliver the work under review. Based in Bali (UTC+8), working remotely. Available for client projects.
+
+## Services
+
+- [Work with me](https://chiliec.github.io/work-with-me/): three services, each quoted after a short call: bringing AI coding agents into an engineering team (usually 4 to 8 weeks), taking a mobile app from idea to the App Store, and rescuing an existing app (crash fixes, Objective-C to Swift, Swift 6 migration).
+- [Case study: AI agents that ship code maintainers merge](https://chiliec.github.io/case-study/): numbers, cost and verification method for an agent pipeline that sends fixes to open-source projects I don't own.
+
+## Work
+
+- [Apps](https://chiliec.github.io/apps/): my own apps live on the App Store.
+- [Portfolio](https://chiliec.github.io/portfolio/): client and product work.
+- [CV (PDF)](https://chiliec.github.io/cv/Vladimir_Babin_CV.pdf)
+- [About](https://chiliec.github.io/about/)
+
+## Selected posts
+
+- [How I work with AI agents: specs, plans, and a memory that survives the session](https://chiliec.github.io/post/How-I-work-with-AI-agents/)
+- [Four App Store apps in ten weeks, solo](https://chiliec.github.io/post/Four-App-Store-apps-in-ten-weeks/)
+- [Shipping a Kotlin Multiplatform app to the App Store with an API key and fastlane](https://chiliec.github.io/post/Shipping-a-Kotlin-Multiplatform-app-to-the-App-Store-with-fastlane/)
+- [46 apps on 5 servers with Kamal, SOPS, and age, solo](https://chiliec.github.io/post/46-apps-on-5-servers-with-Kamal-SOPS-and-age-solo/)
+- [Migrating strangers' apps across Swift versions, 2016–2019](https://chiliec.github.io/post/Migrating-strangers-apps-across-Swift-versions/)
+- [All posts](https://chiliec.github.io/archives/) · [Atom feed](https://chiliec.github.io/atom.xml) · [Sitemap](https://chiliec.github.io/sitemap.xml)
+
+## Contact
+
+- Email: vovababin@gmail.com
+- Telegram: https://t.me/babin
+- LinkedIn: https://linkedin.com/in/vovababin
+- GitHub: https://github.com/chiliec
