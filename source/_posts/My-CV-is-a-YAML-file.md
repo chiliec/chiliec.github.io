@@ -33,7 +33,8 @@ I apply to different kinds of roles: native Apple, cross-platform mobile, full-s
 ```
 source/cv/
 ├── design.yaml                     # theme, fonts, colours, margins
-├── Vladimir_Babin_CV.yaml          # main: Apple platforms + agent-driven delivery
+├── Vladimir_Babin_CV.yaml          # main: agentic software delivery
+├── Vladimir_Babin_CV_iOS.yaml      # iOS and macOS
 ├── Vladimir_Babin_CV_KMP.yaml      # cross-platform mobile
 ├── Vladimir_Babin_CV_FullStack.yaml
 └── Vladimir_Babin_CV_AI.yaml
@@ -70,7 +71,7 @@ A few details that turned out to matter:
 
 - **Pin the version.** RenderCV's CLI changes between releases; a flag that worked in one version fails in the next. `==2.8` means the CV renders the same way next year.
 - **Stable URLs.** The main CV always lives at `/cv/Vladimir_Babin_CV.pdf`. That's the link I put in job applications and profiles. Update the YAML, push, and every link I've ever sent now points to the new version.
-- **Don't break old links.** When I merged the iOS and TON variants into others, their URLs (`/cv-ios/`, `/cv-ton/`) became tiny HTML redirects to the successors. Someone who got the link a month ago still lands on a real CV.
+- **Don't break old links.** When I merged the TON variant into another, its URL (`/cv-ton/`) became a tiny HTML redirect to the successor. Someone who got the link a month ago still lands on a real CV.
 - **Publish the source.** The YAML is copied next to each PDF. Anyone curious can see exactly what the CV is made of.
 
 ## The one-page rule
