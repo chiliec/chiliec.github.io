@@ -39,7 +39,9 @@
 <meta name="twitter:title" content="<%= page.title || config.title %>">
 <meta name="twitter:description" content="<%= desc %>">
 <meta name="author" content="<%= config.author %>">
-<% if (is_post()) { %><meta property="article:published_time" content="<%= page.date.toISOString() %>">
+<% if (is_home()) { %><meta name="google-site-verification" content="cpmO2MIUvgqtMPXO1fBvXlRvNc_v8AViAMa0c86Xpx0">
+<meta name="msvalidate.01" content="9D64ACCE2EE3AA162454797B785B2654">
+<% } %><% if (is_post()) { %><meta property="article:published_time" content="<%= page.date.toISOString() %>">
 <% } %><% if (ld) { %><script type="application/ld+json"><%- JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, ld)).replace(/</g, '\\u003c') %></script>
 <% } %>
 <link rel="preload" href="<%- url_for('/fonts/InstrumentSerif-Regular.woff2') %>" as="font" type="font/woff2" crossorigin>
