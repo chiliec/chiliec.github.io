@@ -52,6 +52,26 @@ I take on a small number of projects at a time, remotely, for teams in any time 
 
 Every project is quoted after a short call, once I understand the scope. I prefer a fixed price for a defined result over billing by the hour.
 
+## Questions people ask
+
+**How long does it take to bring AI coding agents into an engineering team?**
+Usually 4 to 8 weeks. That covers agent context for your repository, verification gates in CI, review rules, cost controls and a handover to your engineers.
+
+**How much does a project cost?**
+There is no price list. You get a written scope and a quote within two days of a short call, and I prefer a fixed price for a defined result over hourly billing.
+
+**Can you build one app for both iOS and Android?**
+Yes, from one codebase with Kotlin Multiplatform. If you only need iOS, I build it natively in Swift and SwiftUI.
+
+**Have you done a large Objective-C to Swift migration before?**
+Yes. At Symplast I led a 100,000-line migration of healthcare apps used daily in US clinics, and the crash rate went down by about 40%. For your app I look at the codebase first and then tell you the scope and timeline.
+
+**Who owns the code when the project ends?**
+You do. You get the source code and everything needed to keep building without me.
+
+**Do you work with teams in other time zones?**
+Yes. I work remotely from Bali (UTC+8) with teams in any time zone.
+
 ## Get in touch
 
 Write a few lines about what you need:

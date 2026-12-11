@@ -9,6 +9,12 @@ menu:
   work with me: /work-with-me/
   cv: /cv/Vladimir_Babin_CV.pdf
 
+# Profiles that identify the same person (schema.org sameAs)
+same_as:
+  - https://github.com/chiliec
+  - https://linkedin.com/in/vovababin
+  - https://t.me/babin
+
 footer:
   text: "© Vladimir Babin"
   source_url: "https://github.com/chiliec/chiliec.github.io"
