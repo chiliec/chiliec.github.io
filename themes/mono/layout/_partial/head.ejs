@@ -66,3 +66,13 @@
 <script defer src="<%- url_for('/js/theme-toggle.js') %>"></script>
 <!-- Umami analytics (self-hosted, analytics.nextgensoft.co); the website id is public by design. -->
 <script defer src="https://analytics.nextgensoft.co/script.js" data-website-id="00a6aa47-add4-4d5f-9ebd-40599b1da91b"></script>
+<script>
+  // Name contact, CV and store link clicks for Umami (its click handler reads data-umami-event).
+  document.addEventListener('DOMContentLoaded', function () {
+    [['a[href^="mailto:"]', 'email'], ['a[href*="t.me/"]', 'telegram'], ['a[href*="linkedin.com/"]', 'linkedin'],
+     ['a[href$=".pdf"]', 'cv'], ['a[href*="/work-with-me/"]', 'work-with-me'], ['a[href*="apps.apple.com/"]', 'app-store']
+    ].forEach(function (r) {
+      document.querySelectorAll(r[0]).forEach(function (a) { a.setAttribute('data-umami-event', r[1]); });
+    });
+  });
+</script>
